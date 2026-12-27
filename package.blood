@@ -1,0 +1,5 @@
+Package {
+    name: "clash_verge_rev_blood"
+    version: "0.1.0"
+    entry: "clash_verge_rev_blood.main"
+}
